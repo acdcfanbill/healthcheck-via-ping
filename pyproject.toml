@@ -1,0 +1,15 @@
+[project]
+name = "healthcheck"
+version = "0.0.1"
+description = "healthcheck based on pings that waits until a later failure"
+requires-python = ">=3.9.6"
+dependencies = [
+    "click>=8.1",
+]
+
+[project.scripts]
+healthcheck = "healthcheck.healthcheck:cli"
+
+[build-system]
+requires = ["flit_core<4"]
+build-backend = "flit_core.buildapi"

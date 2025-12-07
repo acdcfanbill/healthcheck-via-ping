@@ -1,0 +1,6 @@
+#Ignore env, ide, and build dirs
+.venv/
+.idea/
+build/
+dist/
+healthcheck.spec
