@@ -12,3 +12,7 @@ healthcheck
 `pyinstaller src/healthcheck/healthcheck.py`
 ### 5) Use Binaries
 Check in ./dist/healthcheck for binary
+
+## Testing
+If you want to test healthcheck in your current environment before building,
+run `pip install -e .` in the root of the repo
