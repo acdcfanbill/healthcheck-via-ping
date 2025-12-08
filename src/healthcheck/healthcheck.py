@@ -184,7 +184,7 @@ def cli(urls: tuple[str, ...], time_step: float, ping_count: int, success_percen
         print(f'previous failures: {previous_failures}')
         print(f'current failures: {current_failures}')
     if previous_failures and current_failures:
-        sys.exit(-1)
+        sys.exit(1)
 
     # Otherwise exit cleanly
     pass
